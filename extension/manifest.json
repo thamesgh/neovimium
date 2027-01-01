@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Neovimium",
+  "description": "Follow links, scroll and find text with the keyboard.",
+  "version": "0.1.0",
+  "background": {"service_worker": "background.js"},
+  "content_scripts": [{
+    "matches": ["http://*/*", "https://*/*", "file:///*"],
+    "js": ["navigation.js"],
+    "css": ["matches.css"]
+  }]
+}
